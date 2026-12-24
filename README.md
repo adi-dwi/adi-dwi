@@ -4,7 +4,7 @@
 
 I build web applications with React, Node.js and PostgreSQL, and contribute to open-source healthcare software. I also work in C++ to understand how networks and operating systems behave below the framework level.
 
-[SpecMine (live)](https://specmine.vercel.app) · [Open-source contributions](#open-source) · [All repositories](https://github.com/aditya123000?tab=repositories)
+[SpecMine (live)](https://specmine.vercel.app) · [Open-source contributions](#open-source) · [All repositories](https://github.com/aditya123000?tab=repositories) · [Email](mailto:aditya.workmail0907@gmail.com)
 
 ## Open Source
 
@@ -53,3 +53,7 @@ A team project that scores the creditworthiness of borrowers without a formal cr
 ## Current Focus
 
 Backend development, system design, operating systems and computer networks.
+
+## Contact
+
+For work and collaboration, email me at [aditya.workmail0907@gmail.com](mailto:aditya.workmail0907@gmail.com).
