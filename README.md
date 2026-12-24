@@ -1,64 +1,55 @@
-# Hi, I'm Aditya 👋
+# Aditya Dwivedi
 
-💻 Aspiring Software Developer  
-🚀 Currently learning Backend Development  
-📚 Interested in Systems Programming, Operating Systems and Networking  
+**Software developer focused on full-stack web applications, backend systems and networking.**
 
----
+I build web applications with React, Node.js and PostgreSQL, and contribute to open-source healthcare software. I also work in C++ to understand how networks and operating systems behave below the framework level.
 
-## 🚀 Tech Stack
+[SpecMine (live)](https://specmine.vercel.app) · [Open-source contributions](#open-source) · [All repositories](https://github.com/aditya123000?tab=repositories)
 
-**Languages**
-- C++
-- JavaScript
-- SQL
+## Open Source
 
-**Backend**
-- Node.js
-- Express.js
+**[OpenMRS](https://github.com/openmrs/openmrs-esm-patient-chart)**, an open-source medical record system. Merged contributions to the patient chart (TypeScript, React):
 
-**Database**
-- MySQL
-- PostgreSQL (learning)
+- [Persist medication order start dates](https://github.com/openmrs/openmrs-esm-patient-chart/pull/3198): the start date a clinician selects is now saved for new, renewed and revised orders.
+- [Support orders without a visit](https://github.com/openmrs/openmrs-esm-patient-chart/pull/3207): corrected how order basket items handle encounters that have no visit.
 
-**Tools**
-- Git
-- GitHub
-- DBeaver
+I also have pull requests under review in [OpenELIS Global](https://github.com/DIGI-UW/OpenELIS-Global-2/pulls?q=is%3Apr+author%3Aaditya123000), a laboratory information system, and [stdlib](https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+author%3Aaditya123000), a numerical library for JavaScript.
 
----
+## Featured Projects
 
-## 🔥 Featured Project
+### [SpecMine](https://github.com/aditya123000/SpecMine-Device_Comparison_App)
 
-### Compare Devices App
-A web application that allows users to compare technical specifications of devices.
+A full-stack application for searching and comparing phones, laptops, tablets and other devices. [View live site](https://specmine.vercel.app)
 
-**Tech Stack**
-- Node.js
-- Express
-- SQL
-- JavaScript
+- Compares up to three devices side by side, with shareable links and a finder that ranks options by budget and needs
+- Paginated REST API with session-based authentication, rate limiting and health checks
+- Automated tests run through GitHub Actions
 
-**Features**
-- Compare device specifications
-- Search devices
-- Structured backend API
+`React` `Node.js` `Express` `PostgreSQL` `Tailwind CSS`
 
-GitHub Repo:
-https://github.com/aditya123000/CompareDevicesApp
+### [Custom Reliable UDP Transport Protocol](https://github.com/aditya123000/custom-transport-protocol)
 
----
+A file-transfer protocol built on raw UDP sockets to explore how reliable delivery works.
 
-## 📚 Currently Learning
+- Sliding window, cumulative acknowledgements and reordering of out-of-order packets
+- Retransmission with adaptive timeouts based on measured round-trip time
 
-- Operating Systems
-- Computer Networks
-- Backend Development
-- System Design fundamentals
+`C++17` `POSIX sockets` `CMake`
 
----
+### [Cred-ible](https://github.com/abhnvgrg/Cred-ible)
 
+A team project that scores the creditworthiness of borrowers without a formal credit history, using alternative financial data. My work included the database layer, authentication and parts of the interface.
 
-## 📫 Connect With Me
+## Technical Skills
 
-- GitHub: https://github.com/aditya123000
+| Area | Technologies |
+| --- | --- |
+| Languages | JavaScript, TypeScript, C++, SQL |
+| Frontend | React, Next.js, Tailwind CSS |
+| Backend | Node.js, Express, REST APIs |
+| Databases | PostgreSQL, MySQL, Supabase |
+| Tools | Git, GitHub Actions, CMake, Vercel |
+
+## Current Focus
+
+Backend development, system design, operating systems and computer networks.
