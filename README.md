@@ -4,7 +4,7 @@
 
 I build web applications with React, Node.js and PostgreSQL, and contribute to open-source healthcare software. I also work in C++ to understand how networks and operating systems behave below the framework level.
 
-[SpecMine (live)](https://specmine.vercel.app) · [Open-source contributions](#open-source) · [All repositories](https://github.com/adi-dwi?tab=repositories) · [Email](mailto:aditya.workmail0907@gmail.com)
+[SpecMine (live)](https://specmine.vercel.app) · [Open-source contributions](#open-source) · [All repositories](https://github.com/adi-dwi?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/adi-dwivedi) · [LeetCode](https://leetcode.com/u/adi-dwi/) · [Email](mailto:aditya.workmail0907@gmail.com)
 
 ## Open Source
 
