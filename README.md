@@ -4,7 +4,7 @@
 
 I build web applications with React, Node.js and PostgreSQL, and contribute to open-source healthcare software. I also work in C++ to understand how networks and operating systems behave below the framework level.
 
-[SpecMine (live)](https://specmine.vercel.app) · [Open-source contributions](#open-source) · [All repositories](https://github.com/aditya123000?tab=repositories) · [Email](mailto:aditya.workmail0907@gmail.com)
+[SpecMine (live)](https://specmine.vercel.app) · [Open-source contributions](#open-source) · [All repositories](https://github.com/adi-dwi?tab=repositories) · [Email](mailto:aditya.workmail0907@gmail.com)
 
 ## Open Source
 
@@ -13,11 +13,11 @@ I build web applications with React, Node.js and PostgreSQL, and contribute to o
 - [Persist medication order start dates](https://github.com/openmrs/openmrs-esm-patient-chart/pull/3198): the start date a clinician selects is now saved for new, renewed and revised orders.
 - [Support orders without a visit](https://github.com/openmrs/openmrs-esm-patient-chart/pull/3207): corrected how order basket items handle encounters that have no visit.
 
-I also have pull requests under review in [OpenELIS Global](https://github.com/DIGI-UW/OpenELIS-Global-2/pulls?q=is%3Apr+author%3Aaditya123000), a laboratory information system, and [stdlib](https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+author%3Aaditya123000), a numerical library for JavaScript.
+I also have pull requests under review in [OpenELIS Global](https://github.com/DIGI-UW/OpenELIS-Global-2/pulls?q=is%3Apr+author%3Aadi-dwi), a laboratory information system, and [stdlib](https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+author%3Aadi-dwi), a numerical library for JavaScript.
 
 ## Featured Projects
 
-### [SpecMine](https://github.com/aditya123000/SpecMine-Device_Comparison_App)
+### [SpecMine](https://github.com/adi-dwi/SpecMine-Device_Comparison_App)
 
 A full-stack application for searching and comparing phones, laptops, tablets and other devices. [View live site](https://specmine.vercel.app)
 
@@ -27,7 +27,7 @@ A full-stack application for searching and comparing phones, laptops, tablets an
 
 `React` `Node.js` `Express` `PostgreSQL` `Tailwind CSS`
 
-### [Custom Reliable UDP Transport Protocol](https://github.com/aditya123000/custom-transport-protocol)
+### [Custom Reliable UDP Transport Protocol](https://github.com/adi-dwi/custom-transport-protocol)
 
 A file-transfer protocol built on raw UDP sockets to explore how reliable delivery works.
 
